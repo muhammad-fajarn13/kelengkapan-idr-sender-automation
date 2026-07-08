@@ -1,0 +1,50 @@
+{
+  "STATUS2": {
+    "email": "status2@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_2.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "STATUS3": {
+    "email": "status3@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_3.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "STATUS4": {
+    "email": "status4@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_4.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "STATUS5": {
+    "email": "status5@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_5.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "STATUS_INVALID": {
+    "email": "invalid@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_invalid.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "MISSING_MONTH": {
+    "email": "missing@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_missing_month.xlsx",
+    "idr_meeting": "08-07-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "BEFORE_MEETING": {
+    "email": "before@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_5.xlsx",
+    "idr_meeting": "31-12-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  },
+  "OUTSIDE_WINDOW": {
+    "email": "outside@example.com",
+    "source_file": "C:\\Users\\muhammad.fajar\\OneDrive - Triputra Energi Megatara\\Documents\\WorkingatTrive\\04. Automation\\Kelengkapan IDR\\tests\\fixtures\\sample_status_5.xlsx",
+    "idr_meeting": "14-05-2026",
+    "folder_link": "https://example.sharepoint.com/sample-folder"
+  }
+}
